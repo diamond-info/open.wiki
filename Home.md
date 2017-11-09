@@ -28,15 +28,15 @@ The DMD system was launched in 2013 and this coin is a digital time-tested asset
 
 ### Specification Diamond (DMD)
 
-- Total coins: 4 380 000
-- Network Security: 100% active POS + Masternode
-- Block Time: 135s POS
-- Current Rewards: 2.35 DMD / block.
-- POS 35% and 65% Mastermode (MN)
-- Minimum Stake Age: one hour
-- Confirmation: 6 blocks (1 block for QuickTX)
-- Block maturity: 640 for POS and MN
-- Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
+ Total coins: 4 380 000
+ Network Security: 100% active POS + Masternode
+ Block Time: 135s POS
+ Current Rewards: 2.35 DMD / block.
+ POS 35% and 65% Mastermode (MN)
+ Minimum Stake Age: one hour
+ Confirmation: 6 blocks (1 block for QuickTX)
+ Block maturity: 640 for POS and MN
+ Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
 
 ### Social networks and information
 
