@@ -9,6 +9,8 @@ https://github.com/DMDcoin/Diamond/
 ## The official website is here:
 **https://bit.diamonds/**
 
+***
+
 The goal of this project is to provide financial freedom for everyone. It is very difficult to keep your savings from ever-growing inflation  at this time.  Stock and valuable assets can certainly provide you some stability, but it does not guarantee that one or the other company is having a sanctions or experienced pressure from the outside,  suddenly they can   bankrupt or leaves the market.
 The advantage of a decentralized system is that it does not depend on any organization and does not fall under the jurisdiction of any individual state. 
 It's  like a system of values created within a particular community, such as lovers of art, antique or collectors expensive items.
@@ -32,11 +34,11 @@ The DMD system was launched in 2013 and this coin is a digital time-tested asset
 - Network Security: 100% active POS + Masternode
 - Block Time: 135s POS
 - Current Rewards: 2.35 DMD / block.
-+ POS 35% and 65% Mastermode (MN)
-+ Minimum Stake Age: one hour
-+ Confirmation: 6 blocks (1 block for QuickTX)
-+ Block maturity: 640 for POS and MN
-+ Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
+- POS 35% and 65% Mastermode (MN)
+- Minimum Stake Age: one hour
+- Confirmation: 6 blocks (1 block for QuickTX)
+- Block maturity: 640 for POS and MN
+- Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
 
 ### Social networks and information
 
