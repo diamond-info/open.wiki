@@ -6,7 +6,9 @@ Project source code and versions for different operating systems is located here
 
 https://github.com/DMDcoin/Diamond/
 
-The official website is here: https://bit.diamonds/
+## The official website is here:
+**https://bit.diamonds/**
+
 The goal of this project is to provide financial freedom for everyone. It is very difficult to keep your savings from ever-growing inflation  at this time.  Stock and valuable assets can certainly provide you some stability, but it does not guarantee that one or the other company is having a sanctions or experienced pressure from the outside,  suddenly they can   bankrupt or leaves the market.
 The advantage of a decentralized system is that it does not depend on any organization and does not fall under the jurisdiction of any individual state. 
 It's  like a system of values created within a particular community, such as lovers of art, antique or collectors expensive items.
@@ -24,7 +26,7 @@ In the further, the system MN will be involved in the platform for the exchange 
 Community DMD provides full information support to all comers. We have a few resources, a page with questions and answers and individual #Slack channel for support
 The DMD system was launched in 2013 and this coin is a digital time-tested asset.
 
-Specification Diamond (DMD)
+### Specification Diamond (DMD)
 
 Total coins: 4 380 000
 Network Security: 100% active POS + Masternode
@@ -36,7 +38,7 @@ Confirmation: 6 blocks (1 block for QuickTX)
 Block maturity: 640 for POS and MN
 Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
 
-Social networks and information
+### Social networks and information
 
 1. https://bit.diamonds/Official website
 1. https://github.com/DMDcoin/DiamondWallet and source code
@@ -52,14 +54,14 @@ Social networks and information
 1. https://diamond-info.github.io/ page with Answers and Questions
 
 
-Official channels for communication
+### Official channels for communication
 
 1. https://bit.diamonds/Official website
 1. https://bit.diamonds/contact.php#Slack Channel
 1. https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
 1. http://bit.diamonds/communityCommunity Forum
 
-Other links
+### Other links
 
 1. https://bit.diamonds/DMD_WP_1.0.pdfDMD Diamond 3.0 WHITE PAPER  Read
 1. http://bit.diamonds/how_transition_short.pdfDMD 2.0 to 3.0 Transition Guide  Important!
