@@ -9,13 +9,11 @@ https://github.com/DMDcoin/Diamond/
 ## The official website is here:
 **https://bit.diamonds/**
 
-***
 
 The goal of this project is to provide financial freedom for everyone. It is very difficult to keep your savings from ever-growing inflation  at this time.  Stock and valuable assets can certainly provide you some stability, but it does not guarantee that one or the other company is having a sanctions or experienced pressure from the outside,  suddenly they can   bankrupt or leaves the market.
 The advantage of a decentralized system is that it does not depend on any organization and does not fall under the jurisdiction of any individual state. 
 It's  like a system of values created within a particular community, such as lovers of art, antique or collectors expensive items.
-Each  of investor Diamond (DMD) has regular income, in accordance with the General concept and rules described in the White Paper: 
-http://bit.diamonds/paperwallet/
+Each  of investor Diamond (DMD) has regular income, in accordance with the General concept and rules described in the [White Paper:](http://bit.diamonds/paperwallet/) 
 Gradual reduction of inflation and a fixed number of coins in the system (to be created only 4.38 million DMD in circulation) ensures the stability of DMD and financial interest.
 From the beginning, Diamond was created as an asset for the accumulation and storage of your wealth.
 Given the unique technical characteristics, in the DMD there is everything to get success.
