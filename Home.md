@@ -38,39 +38,39 @@ Transaction Fee: 0.00005 DMD (depends on the size of the selected group)
 
 Social networks and information
 
-https://bit.diamonds/Official website
-https://github.com/DMDcoin/DiamondWallet and source code
-https://www.facebook.com/dmdcoinSocial network Facebook
-https://twitter.com/CryptonitDMDOfficial account in the Twitter
-https://www.reddit.com/r/dmdReddit news
-https://cryptocointalk.com/topic/2228-diamond-dmd-information/Cryptocointalk forum
-https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
-https://bit.diamonds/contact.php#Slack Channel
-http://bit.diamonds/communityCommunity Forum
-https://dmddiamond.wufoo.com/forms/subscribe-to-dmd-diamond-newsletter/Subscribe to DMD Newsletter
-https://cryptocurrencytalk.com/topic/2228-ann-%C2%A4-dmd-diamond-30-scarce-%C2%A4-valuable-%C2%A4-secure-pos-30-masternodes-65/ bits.media
-https://diamond-info.github.io/ page with Answers and Questions
+1. https://bit.diamonds/Official website
+1. https://github.com/DMDcoin/DiamondWallet and source code
+1. https://www.facebook.com/dmdcoinSocial network Facebook
+1. https://twitter.com/CryptonitDMDOfficial account in the Twitter
+1. https://www.reddit.com/r/dmdReddit news
+1. https://cryptocointalk.com/topic/2228-diamond-dmd-information/Cryptocointalk forum
+1. https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
+1. https://bit.diamonds/contact.php#Slack Channel
+1. http://bit.diamonds/communityCommunity Forum
+1. https://dmddiamond.wufoo.com/forms/subscribe-to-dmd-diamond-newsletter/Subscribe to DMD Newsletter
+1. https://cryptocurrencytalk.com/topic/2228-ann-%C2%A4-dmd-diamond-30-scarce-%C2%A4-valuable-%C2%A4-secure-pos-30-masternodes-65/ bits.media
+1. https://diamond-info.github.io/ page with Answers and Questions
 
 
 Official channels for communication
 
-https://bit.diamonds/Official website
-https://bit.diamonds/contact.php#Slack Channel
-https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
-http://bit.diamonds/communityCommunity Forum
+1. https://bit.diamonds/Official website
+1. https://bit.diamonds/contact.php#Slack Channel
+1. https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
+1. http://bit.diamonds/communityCommunity Forum
 
 Other links
 
-https://bit.diamonds/DMD_WP_1.0.pdfDMD Diamond 3.0 WHITE PAPER  Read
-http://bit.diamonds/how_transition_short.pdfDMD 2.0 to 3.0 Transition Guide  Important!
-https://bit.diamonds/app/dnl/Diamond_Masternode_Setup_Guides.zipA pack of 5 Diamond Masternode Setup Guides  Setting
-https://dmdmn.miningfield.com/Shared Masternodes + Hosting by MiningField  service
-https://node-vps.com/web/Masternodes Hosting by node-vps.com  service
-https://cloudmining.bit.diamonds/Diamond Cloud Mining  service
-https://github.com/DMDcoin/Diamond/releasesWallet for Windows  Wallet
-https://github.com/DMDcoin/Diamond/releases/download/3.0.0.13/DMD-Qt.dmgWallet for Mac (community compiled)  Wallet
-https://github.com/DMDcoin/Diamond/releasesWallet for Linux  Wallet
-https://github.com/DMDcoin/DiamondSource Code / Unix  Wallet
+1. https://bit.diamonds/DMD_WP_1.0.pdfDMD Diamond 3.0 WHITE PAPER  Read
+1. http://bit.diamonds/how_transition_short.pdfDMD 2.0 to 3.0 Transition Guide  Important!
+1. https://bit.diamonds/app/dnl/Diamond_Masternode_Setup_Guides.zipA pack of 5 Diamond Masternode Setup Guides  Setting
+1. https://dmdmn.miningfield.com/Shared Masternodes + Hosting by MiningField  service
+1. https://node-vps.com/web/Masternodes Hosting by node-vps.com  service
+1. https://cloudmining.bit.diamonds/Diamond Cloud Mining  service
+1. https://github.com/DMDcoin/Diamond/releasesWallet for Windows  Wallet
+1. https://github.com/DMDcoin/Diamond/releases/download/3.0.0.13/DMD-Qt.dmgWallet for Mac (community compiled)  Wallet
+1. https://github.com/DMDcoin/Diamond/releasesWallet for Linux  Wallet
+1. https://github.com/DMDcoin/DiamondSource Code / Unix  Wallet
 
 
-E-mail technical support contact@bit.diamonds, available 24 hours a day and 365 days a year.
+* E-mail technical support contact@bit.diamonds, available 24 hours a day and 365 days a year.
