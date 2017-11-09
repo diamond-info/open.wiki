@@ -1,6 +1,10 @@
-Welcome to the Diamond wiki! - digital crypto currency for store wealth.
+# Welcome to the Diamond wiki! - digital crypto currency for store wealth.
 
-Project source code and versions for different operating systems is located here: https://github.com/DMDcoin/Diamond/
+![image](http://s1.bild.me/bilder/110417/4670422qlPKuHyZhfn.png)
+
+Project source code and versions for different operating systems is located here:
+
+https://github.com/DMDcoin/Diamond/
 
 The official website is here: https://bit.diamonds/
 The goal of this project is to provide financial freedom for everyone. It is very difficult to keep your savings from ever-growing inflation  at this time.  Stock and valuable assets can certainly provide you some stability, but it does not guarantee that one or the other company is having a sanctions or experienced pressure from the outside,  suddenly they can   bankrupt or leaves the market.
