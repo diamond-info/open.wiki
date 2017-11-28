@@ -53,6 +53,7 @@ The DMD system was launched in 2013 and this coin is a digital time-tested asset
 1. https://dmddiamond.wufoo.com/forms/subscribe-to-dmd-diamond-newsletter/Subscribe to DMD Newsletter
 1. https://cryptocurrencytalk.com/topic/2228-ann-%C2%A4-dmd-diamond-30-scarce-%C2%A4-valuable-%C2%A4-secure-pos-30-masternodes-65/ bits.media
 1. https://diamond-info.github.io/ page with Answers and Questions
+1. http://paperwallet.bit.diamonds/ Paper Wallet
 
 
 ### Official channels for communication
