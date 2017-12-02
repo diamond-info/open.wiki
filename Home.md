@@ -22,6 +22,9 @@ Given the unique technical characteristics, in the DMD there is everything to ge
 DMD is based on the engine, not allowing to use the system POW with a large consumption of electricity. Thus, the DMD system has a much larger economy and energy efficiency with proper network security.
 The concept of active POS in combination with the Masternode technology allows to make fast and secure transactions worldwide.
 The system also allows the Masternode to their owners  having a guaranteed payments. To run one Masternode (MN), the user must have the 10000 DMD. Reward between the POS and the MN is allocated in accordance with system code and is 65% for MN and 35% for POS
+
+![image](https://diamond-info.github.io/img-fq/POS_MN.gif)
+
 In the further, the system MN will be involved in the platform for the exchange of values and information between the various nodes and servers DMD
 
 Community DMD provides full information support to all comers. We have a few resources, a page with questions and answers and individual #Slack channel for support
